@@ -174,9 +174,8 @@ PUBLIC_SANITY_DATASET=production
 ## 📞 Contact Information
 
 For business inquiries:
-- **Email**: info.medssimport@gmail.com
-- **Phone**: +34 667 91 80 18
-- **Commercial**: +34 624 18 32 01
+- **Email**: mohamedkassi167@gmail.com
+- **linkedIn**: (https://www.linkedin.com/in/mohammed-kassi/)
 
 ## 📄 License
 
